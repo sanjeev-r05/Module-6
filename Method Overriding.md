@@ -14,7 +14,22 @@ To write a Python program that demonstrates class inheritance by creating a pare
 7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
 
 ## 💻 PROGRAM:
+```
+class Fish:
+    def type(self):
+        print("fish")
+class Shark(Fish):
+	def type(self):
+	    print("shark")
 
+obj_goldfish=Fish()
+obj_hammerhead=Shark()
+for i in (obj_goldfish,obj_hammerhead):
+    i.type()
+```
 ## OUTPUT
 
+<img width="598" height="237" alt="503653827-5a5dc855-2bdf-46e6-833f-5b223c721dcd" src="https://github.com/user-attachments/assets/f5f77e61-3238-4122-9e60-72268db49eb2" />
+
 ## RESULT
+Thus the python program is executed successfully.
